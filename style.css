@@ -1,0 +1,145 @@
+
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background:#f5f5f5;
+    color:#333;
+}
+
+
+header{
+    background:#1f1f1f;
+    color:white;
+    padding:20px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+}
+nav a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:bold;
+}
+nav a:hover{
+    color:#00c4ff;
+}
+
+
+.hero{
+    background:#b6b4b4;
+    color:white;
+    height:380px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+.hero-content{
+    max-width:500px;
+}
+.profile-pic{
+    width:140px;
+    height:140px;
+    border-radius:50%;
+    border:4px solid #00c4ff;
+    object-fit:cover;
+    margin-bottom:15px;
+}
+
+
+section{
+    padding:60px 80px;
+}
+.section-title{
+    font-size:30px;
+    margin-bottom:20px;
+    border-left:5px solid #00c4ff;
+    padding-left:10px;
+}
+
+
+.about{
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.15);
+}
+
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(250px, 1fr));
+    gap:25px;
+}
+.project-card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.15);
+}
+.project-image{
+    width:100%;
+    height:160px;
+    background:#f5f5f5;
+    border:2px dashed #ccc;
+    border-radius:8px;
+    margin-bottom:15px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+.project-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    border-radius:6px;
+}
+
+
+.skills{
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.15);
+    max-width:600px;
+}
+.skills ul{
+    list-style:square;
+    padding-left:25px;
+}
+.skills li{
+    margin:12px 0;
+    font-size:16px;
+    font-weight:500;
+}
+
+
+.contact-info{
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.15);
+    max-width:500px;
+    font-size:17px;
+}
+
+.contact-info p{
+    margin:15px 0;
+    padding-left:10px;
+    border-left:4px solid #00c4ff;
+}
+
+.contact-info strong{
+    color:#1f1f1f;
+}
+
+
+footer{
+    background:#1f1f1f;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
